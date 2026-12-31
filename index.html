@@ -69,7 +69,7 @@
       --cream:#f6f3ed;
       --paper:#ffffff;
       --ink:#172126;
-      --muted:#6f787a;
+      --muted:#626c6e;
       --line:#e1e6e5;
       --shadow:0 24px 70px rgba(15,37,44,.11);
       --shadow-soft:0 16px 42px rgba(15,37,44,.075);
@@ -85,7 +85,7 @@
       line-height:1.6;
     }
     a{text-decoration:none;color:inherit}
-    img{max-width:100%;display:block}
+    img{max-width:100%;height:auto;display:block}
     button,input,select,textarea{font:inherit}
     button{cursor:pointer}
     .container{width:min(1180px,92%);margin:auto}
@@ -127,10 +127,13 @@
       transition:.25s ease;
     }
     .btn:hover{transform:translateY(-2px)}
+    .btn:focus-visible,.menu-btn:focus-visible,.faq-q:focus-visible{
+      outline:3px solid var(--green);outline-offset:3px;
+    }
     .btn-dark{background:var(--navy-2);color:#fff;box-shadow:0 12px 30px rgba(15,37,44,.18)}
     .btn-dark:hover{background:#183b45}
     .btn-light{background:#fff;border-color:var(--line);color:var(--navy-2)}
-    .btn-gold{background:var(--gold);color:#fff}
+    .btn-gold{background:var(--gold);color:var(--navy-2)}
     .btn-outline-white{border-color:rgba(255,255,255,.28);color:#fff}
     .tag{
       display:inline-flex;align-items:center;
@@ -238,10 +241,10 @@
       box-shadow:0 24px 54px rgba(0,0,0,.18);
     }
     .panel-card small{
-      color:var(--gold);font-size:11px;text-transform:uppercase;
+      color:#76571f;font-size:11px;text-transform:uppercase;
       letter-spacing:1.5px;font-weight:900;
     }
-    .panel-card h3{font-size:29px;margin:7px 0 12px}
+    .panel-card h2{font-size:29px;letter-spacing:normal;margin:7px 0 12px}
     .panel-row{
       display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
       color:var(--muted);font-size:13px;font-weight:650;
@@ -253,7 +256,7 @@
     .trust-item{padding:27px 24px;border-right:1px solid var(--line)}
     .trust-item:last-child{border-right:0}
     .trust-item span{
-      display:block;color:var(--gold);font-weight:900;font-size:12px;letter-spacing:1.3px;
+      display:block;color:#76571f;font-weight:900;font-size:12px;letter-spacing:1.3px;
       margin-bottom:5px;
     }
     .trust-item strong{font-size:18px;color:var(--navy-2)}
@@ -266,6 +269,7 @@
     }
     .about-card img{width:190px;margin-bottom:23px}
     .about-card p{color:var(--muted);font-size:15px}
+    .about-card-title{font-size:28px;font-weight:800;line-height:1.08;color:var(--navy-2);margin-bottom:13px}
     .about-copy .lead{margin:20px 0}
     .audiences{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}
 
@@ -281,7 +285,7 @@
       border:1px solid rgba(31,91,82,.08);border-radius:50%;
     }
     .service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-soft)}
-    .service-num{font-size:12px;color:var(--gold);font-weight:900;letter-spacing:1.4px}
+    .service-num{font-size:12px;color:#76571f;font-weight:900;letter-spacing:1.4px}
     .service-card h3{font-size:27px;margin:22px 0 13px}
     .service-card p{color:var(--muted);font-size:15px}
     .service-card ul{list-style:none;margin-top:20px}
@@ -296,6 +300,7 @@
     }
     .service-card.featured h3{color:#fff}
     .service-card.featured p,.service-card.featured li{color:rgba(255,255,255,.72)}
+    .service-card.featured .service-num{color:#e2be83}
     .service-card.featured li:before{color:#e2be83}
 
     /* Key service split */
@@ -322,7 +327,7 @@
       border:1px solid var(--line);background:#fff;border-radius:21px;padding:29px;
     }
     .process-card strong{
-      color:#d7bd91;font-size:43px;display:block;line-height:1;
+      color:#76571f;font-size:43px;display:block;line-height:1;
     }
     .process-card h3{font-size:20px;margin:16px 0 9px}
     .process-card p{color:var(--muted);font-size:14px}
@@ -340,6 +345,7 @@
       margin-bottom:20px;overflow:hidden;border-radius:16px;background:#eef1ef;
     }
     .project-media img{display:block;width:100%;height:100%;object-fit:cover}
+    .project-media:focus-visible{outline:3px solid var(--green);outline-offset:4px}
     .project:first-child .project-media img{object-position:center 15%}
     .project-info{display:flex;flex:1;flex-direction:column;align-items:flex-start}
     .project-info h3{color:var(--navy-2);font-size:22px;margin-top:18px}
@@ -352,7 +358,7 @@
     }
     .instagram-update{
       display:flex;align-items:center;justify-content:space-between;gap:24px;
-      margin-top:22px;padding:28px 32px;border-radius:22px;
+      margin:22px 0 28px;padding:28px 32px;border-radius:22px;
       background:linear-gradient(145deg,var(--navy),var(--navy-2));color:#fff;
     }
     .instagram-update h3{font-size:clamp(22px,3vw,32px);line-height:1.25}
@@ -426,7 +432,7 @@
     .footer-logo{
       width:190px;background:#fff;border-radius:13px;padding:11px 14px;margin-bottom:16px;
     }
-    footer h4{color:#fff;margin-bottom:12px}
+    footer h2{font-size:15px;letter-spacing:normal;color:#fff;margin-bottom:12px}
     footer a{display:block;font-size:13px;margin:6px 0}
     .footer-bottom{
       margin-top:34px;padding-top:21px;border-top:1px solid rgba(255,255,255,.1);
@@ -437,10 +443,12 @@
     .wa-floating{
       position:fixed;right:20px;bottom:20px;z-index:950;
       min-height:58px;padding:0 19px;border-radius:999px;
-      background:#25d366;color:#fff;font-weight:900;
+      background:#176b3a;color:#fff;font-weight:900;
       display:flex;align-items:center;justify-content:center;gap:8px;
       box-shadow:0 12px 34px rgba(0,0,0,.22);
     }
+    .wa-floating:hover{background:#125d32;color:#fff}
+    .wa-floating:focus-visible{outline:3px solid var(--navy-2);outline-offset:3px}
 
     /* Reveal */
     .reveal{opacity:0;transform:translateY(16px);transition:.6s ease}
@@ -504,12 +512,12 @@
 <header>
   <div class="container nav">
     <a href="#home" class="brand" aria-label="GEOS – Soluzioni Edili">
-      <img src="./assets/logo.png" alt="Logo GEOS – Soluzioni Edili"
+      <img src="./assets/logo.png" alt="Logo GEOS – Soluzioni Edili" width="1536" height="768"
            onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
       <span class="brand-fallback">GEOS – SOLUZIONI EDILI</span>
     </a>
 
-    <nav class="nav-links" id="navLinks">
+    <nav class="nav-links" id="navLinks" aria-label="Navigazione principale">
       <a href="#azienda">Azienda</a>
       <a href="#servizi">Servizi</a>
       <a href="#metodo">Come lavoriamo</a>
@@ -517,7 +525,7 @@
       <a href="#preventivo" class="btn btn-dark">Richiedi sopralluogo</a>
     </nav>
 
-    <button class="menu-btn" aria-label="Apri menu" onclick="toggleMenu()">☰</button>
+    <button class="menu-btn" type="button" aria-label="Apri menu" aria-controls="navLinks" aria-expanded="false" onclick="toggleMenu()">☰</button>
   </div>
 </header>
 
@@ -550,12 +558,12 @@
         <div class="geom three"></div>
 
         <div class="panel-logo">
-          <img src="./assets/logo.png" alt="GEOS – Soluzioni Edili">
+          <img src="./assets/logo.png" alt="GEOS – Soluzioni Edili" width="1536" height="768">
         </div>
 
         <div class="panel-card">
           <small>Edilizia su misura</small>
-          <h3>Dalla demolizione alle finiture.</h3>
+          <h2>Dalla demolizione alle finiture.</h2>
           <div class="panel-row">
             <span>Ristrutturazioni</span>
             <span>Cartongesso</span>
@@ -577,8 +585,8 @@
   <section class="section" id="azienda">
     <div class="container about-grid">
       <aside class="about-card reveal">
-        <img src="./assets/logo.png" alt="GEOS – Soluzioni Edili">
-        <h3 style="font-size:28px;margin-bottom:13px">Un'impresa, un solo punto di riferimento.</h3>
+        <img src="./assets/logo.png" alt="GEOS – Soluzioni Edili" width="1536" height="768">
+        <p class="about-card-title">Un'impresa, un solo punto di riferimento.</p>
         <p>
           Seguiamo interventi di ristrutturazione e finitura con un approccio pratico,
           ordinato e trasparente.
@@ -624,7 +632,7 @@
 
       <div class="services-grid">
         <article class="service-card featured reveal">
-          <span class="service-num">01 / RISTRUTTUZIONI</span>
+          <span class="service-num">01 / RISTRUTTURAZIONI</span>
           <h3>Ristrutturazioni complete</h3>
           <p>
             Appartamenti, uffici e locali: dalla demolizione alle finiture, con coordinamento
@@ -798,45 +806,43 @@
           <p>Clicca e apri Instagram per scoprire gli aggiornamenti recenti di GEOS.</p>
         </div>
         <a class="btn" href="https://www.instagram.com/geos.soluzioniedili/" target="_blank" rel="noopener noreferrer" aria-label="Apri il profilo Instagram GEOS Soluzioni Edili">Apri Instagram ↗</a>
-      </div> <br>
+      </div>
 
       <div class="portfolio-grid">
         <article class="project reveal">
-          <a class="project-media" href="assets/progetti/cartongesso-lavoro.mp4" target="_blank" rel="noopener noreferrer" aria-label="Riproduci il video del lavoro in cartongesso con pareti curve e nicchie">
+          <a class="project-media" href="cartongesso-firenze.html#video-cartongesso-curve-nicchie" aria-label="Vai al video della parete curva con nicchie in cartongesso">
             <img src="assets/progetti/cartongesso-lavoro.jpg" alt="Parete realizzata in cartongesso con nicchie verticali e archi curvilinei in un ambiente in lavorazione" width="360" height="640" loading="lazy">
           </a>
           <div class="project-info">
             <span class="tag">Intervento documentato · Cartongesso</span>
             <h3>Pareti curve e nicchie in cartongesso</h3>
-            <p>Il video documenta la realizzazione di superfici curvilinee e nicchie integrate in cartongesso, con ritaglio e raccordi visibili durante la lavorazione.</p>
-            <a class="service-more" href="cartongesso-firenze.html">Scopri il servizio di cartongesso a Firenze →</a>
-            <a class="project-source" href="assets/progetti/cartongesso-lavoro.mp4" target="_blank" rel="noopener noreferrer">Guarda il video dell'intervento ↗</a>
+            <p>Abbiamo realizzato una parete curva con nicchie integrate. Nel video si vedono i profili ad arco e i raccordi tra le superfici.</p>
+            <a class="service-more" href="cartongesso-firenze.html#video-cartongesso-curve-nicchie">Guarda il video della parete curva con nicchie →</a>
           </div>
         </article>
 
         <article class="project reveal">
-          <a class="project-media" href="assets/progetti/bagno-vasca-doccia.mp4" target="_blank" rel="noopener noreferrer" aria-label="Riproduci il video della sostituzione della vasca con una doccia">
+          <a class="project-media" href="rifacimento-bagni-firenze.html#video-bagno-vasca-doccia" aria-label="Vai al video della trasformazione da vasca a doccia">
             <img src="assets/progetti/bagno-vasca-doccia.jpg" alt="Bagno rinnovato con doccia al posto della vecchia vasca, box in vetro e lavabo con mobile" width="360" height="640" loading="lazy">
           </a>
           <div class="project-info">
             <span class="tag">Intervento documentato · Bagno</span>
-            <h3>Da vasca a doccia in una ristrutturazione completa</h3>
-            <p>La caption del reel descrive la rimozione della vecchia vasca e la realizzazione di una doccia ampia e funzionale nell'ambito del rifacimento completo del bagno. Il video mostra l'ambiente finito.</p>
-            <a class="service-more" href="rifacimento-bagni-firenze.html">Scopri il servizio per il bagno →</a>
-            <a class="project-source" href="https://www.instagram.com/geos.soluzioniedili/reel/Dgzk943IZ03/" target="_blank" rel="noopener noreferrer">Guarda il reel originale su Instagram ↗</a>
+            <h3>Da vasca a doccia</h3>
+            <p>Durante la ristrutturazione del bagno abbiamo sostituito la vasca con una doccia ampia. Guarda il risultato con il box in vetro e il nuovo lavabo.</p>
+            <a class="service-more" href="rifacimento-bagni-firenze.html#video-bagno-vasca-doccia">Guarda il video della trasformazione da vasca a doccia →</a>
+            <a class="project-source" href="https://www.instagram.com/geos.soluzioniedili/reel/Dgzk943IZ03/" target="_blank" rel="noopener noreferrer">Guarda il reel anche su Instagram ↗</a>
           </div>
         </article>
 
         <article class="project reveal">
-          <a class="project-media" href="assets/progetti/imbiancature-geometrie-pulite.mp4" target="_blank" rel="noopener noreferrer" aria-label="Riproduci il video sulle geometrie e le superfici">
+          <a class="project-media" href="imbiancature-firenze.html#video-imbiancatura-interno" aria-label="Vai al video della stanza in preparazione per l'imbiancatura">
             <img src="assets/progetti/imbiancature-geometrie-pulite.jpg" alt="Ambiente in lavorazione con arredi protetti e superfici in preparazione" width="360" height="640" loading="lazy">
           </a>
           <div class="project-info">
             <span class="tag">Intervento documentato · Imbiancatura</span>
-            <h3>Geometrie pulite e superfici impeccabili</h3>
-            <p>Il video mostra un ambiente in lavorazione, con gli arredi protetti e le superfici in preparazione. Il contenuto fornito da GEOS lo associa alle imbiancature.</p>
-            <a class="service-more" href="imbiancature-firenze.html">Scopri il servizio di imbiancatura →</a>
-            <a class="project-source" href="assets/progetti/imbiancature-geometrie-pulite.mp4" target="_blank" rel="noopener noreferrer">Guarda il video dell'intervento ↗</a>
+            <h3>Interno in preparazione all'imbiancatura</h3>
+            <p>Prima di imbiancare abbiamo protetto gli arredi e preparato le superfici. Qui si vede la stanza durante i lavori.</p>
+            <a class="service-more" href="imbiancature-firenze.html#video-imbiancatura-interno">Guarda la stanza in preparazione →</a>
           </div>
         </article>
       </div>
@@ -876,7 +882,7 @@
             e manutenzione continuativa per case, B&B e Condomini.
           </p>
         </div>
-        <a href="GeosCare.html" target="_blank" rel="noopener" class="btn btn-light">
+        <a href="GeosCare.html" class="btn btn-light">
           Scopri GEOS Care
         </a>
       </div>
@@ -961,28 +967,28 @@
 
       <div class="faq">
         <div class="faq-item">
-          <button class="faq-q">Fate ristrutturazioni complete?<span>+</span></button>
-          <div class="faq-a">Sì. GEOS – Soluzioni Edili segue ristrutturazioni complete e coordina le principali lavorazioni del cantiere.</div>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-ristrutturazioni">Fate ristrutturazioni complete?<span>+</span></button>
+          <div class="faq-a" id="faq-ristrutturazioni">Sì. GEOS – Soluzioni Edili segue ristrutturazioni complete e coordina le principali lavorazioni del cantiere.</div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-q">Posso richiedere solo cartongesso o imbiancatura?<span>+</span></button>
-          <div class="faq-a">Sì. È possibile richiedere anche una singola lavorazione senza dover effettuare una ristrutturazione completa.</div>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-singoli-servizi">Posso richiedere solo cartongesso o imbiancatura?<span>+</span></button>
+          <div class="faq-a" id="faq-singoli-servizi">Sì. È possibile richiedere anche una singola lavorazione senza dover effettuare una ristrutturazione completa.</div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-q">Come ricevo il preventivo?<span>+</span></button>
-          <div class="faq-a">Dopo una prima descrizione del progetto e, quando necessario, un sopralluogo, vengono definite le lavorazioni e preparata la proposta economica.</div>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-preventivo">Come ricevo il preventivo?<span>+</span></button>
+          <div class="faq-a" id="faq-preventivo">Dopo una prima descrizione del progetto e, quando necessario, un sopralluogo, vengono definite le lavorazioni e preparata la proposta economica.</div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-q">Lavorate anche con aziende, B&B e condomini?<span>+</span></button>
-          <div class="faq-a">Sì. GEOS – Soluzioni Edili si rivolge a privati, aziende, strutture ricettive e condomini nell'area di Firenze e provincia.</div>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-clienti">Lavorate anche con aziende, B&B e condomini?<span>+</span></button>
+          <div class="faq-a" id="faq-clienti">Sì. GEOS – Soluzioni Edili si rivolge a privati, aziende, strutture ricettive e condomini nell'area di Firenze e provincia.</div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-q">E per le piccole manutenzioni dopo i lavori?<span>+</span></button>
-          <div class="faq-a">Per l'assistenza continuativa è disponibile GEOS Care, il servizio separato dedicato alla manutenzione di case e immobili.</div>
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-care">E per le piccole manutenzioni dopo i lavori?<span>+</span></button>
+          <div class="faq-a" id="faq-care">Per l'assistenza continuativa è disponibile GEOS Care, il servizio separato dedicato alla manutenzione di case e immobili.</div>
         </div>
       </div>
     </div>
@@ -994,7 +1000,7 @@
     <div class="footer-grid">
       <div>
         <div class="footer-logo">
-          <img src="./assets/logo.png" alt="GEOS – Soluzioni Edili">
+          <img src="./assets/logo.png" alt="GEOS – Soluzioni Edili" width="1536" height="768">
         </div>
         <p style="max-width:390px;font-size:13px">
           Ristrutturazioni complete, cartongesso e imbiancature a Firenze e provincia.
@@ -1002,7 +1008,7 @@
       </div>
 
       <div>
-        <h4>GEOS – Soluzioni Edili</h4>
+        <h2>GEOS – Soluzioni Edili</h2>
         <a href="#azienda">Azienda</a>
         <a href="#servizi">Servizi</a>
         <a href="#metodo">Come lavoriamo</a>
@@ -1010,7 +1016,7 @@
       </div>
 
       <div>
-        <h4>Contatti</h4>
+        <h2>Contatti</h2>
         <a href="tel:+393317026234">Aiet · +39 331 702 6234</a>
         <a href="tel:+393898883634">Musa · +39 389 888 3634</a>
         <a href="mailto:geossoluzioni@gmail.com">geossoluzioni@gmail.com</a>
@@ -1035,12 +1041,18 @@
   const WHATSAPP_NUMBER = "393898883634";
 
   function toggleMenu(){
-    document.getElementById("navLinks").classList.toggle("open");
+    const nav = document.getElementById("navLinks");
+    const button = document.querySelector(".menu-btn");
+    const isOpen = nav.classList.toggle("open");
+    button.setAttribute("aria-expanded", String(isOpen));
+    button.setAttribute("aria-label", isOpen ? "Chiudi menu" : "Apri menu");
   }
 
   document.querySelectorAll("#navLinks a").forEach(link=>{
     link.addEventListener("click",()=>{
       document.getElementById("navLinks").classList.remove("open");
+      document.querySelector(".menu-btn").setAttribute("aria-expanded", "false");
+      document.querySelector(".menu-btn").setAttribute("aria-label", "Apri menu");
     });
   });
 
@@ -1048,6 +1060,7 @@
     button.addEventListener("click",()=>{
       const item = button.parentElement;
       item.classList.toggle("active");
+      button.setAttribute("aria-expanded", String(item.classList.contains("active")));
       button.querySelector("span").textContent = item.classList.contains("active") ? "−" : "+";
     });
   });

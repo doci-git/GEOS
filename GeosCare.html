@@ -28,10 +28,10 @@
       --cream:#f6f2ea;
       --paper:#fbfaf7;
       --ink:#12202d;
-      --muted:#697784;
+      --muted:#596671;
       --line:#dde2e6;
       --white:#fff;
-      --green:#25a26b;
+      --green:#176b3a;
       --shadow:0 22px 60px rgba(9,22,34,.11);
       --radius:24px;
     }
@@ -40,7 +40,7 @@
     body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
     body.menu-open{overflow:hidden}
     a{text-decoration:none;color:inherit}
-    img{max-width:100%;display:block}
+    img{max-width:100%;height:auto;display:block}
     button{font:inherit}
     .container{width:min(1180px,92%);margin:auto}
 
@@ -52,12 +52,14 @@
     .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
     .logo-wrap{display:flex;align-items:center;gap:14px;min-width:190px}
     .logo-wrap img{height:58px;width:auto;object-fit:contain}
-    .care-tag{font:700 10px/1 Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);border-left:1px solid #d7d9db;padding-left:14px}
+    .care-tag{font:700 10px/1 Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#76571f;border-left:1px solid #d7d9db;padding-left:14px}
     .navlinks{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:600;color:#3f4b56}
     .navlinks a{position:relative}
     .navlinks a:after{content:"";position:absolute;left:0;bottom:-8px;width:0;height:2px;background:var(--gold);transition:.2s}
     .navlinks a:hover:after{width:100%}
     .menu-btn{display:none;border:0;background:transparent;width:42px;height:42px;cursor:pointer;font-size:22px;color:var(--navy)}
+    .menu-btn:hover{background:rgba(13,24,36,.06);border-radius:8px}
+    .menu-btn:focus-visible{outline:3px solid #76571f;outline-offset:2px;border-radius:8px}
 
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border-radius:12px;font-weight:700;font-size:14px;border:1px solid transparent;transition:.2s ease;cursor:pointer}
     .btn:hover{transform:translateY(-1px)}
@@ -65,7 +67,7 @@
     .btn-gold{background:var(--gold);color:#111820}
     .btn-light{background:#fff;color:var(--navy);border-color:#e4e7e9}
     .btn-outline-light{color:#fff;border-color:rgba(255,255,255,.24);background:rgba(255,255,255,.06)}
-    .btn-wa{background:#1f9d66;color:white}
+    .btn-wa{background:#176b3a;color:white}
 
     .hero{position:relative;overflow:hidden;background:var(--cream);padding:0}
     .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(13,24,36,.035),transparent 45%),radial-gradient(circle at 82% 18%,rgba(201,155,70,.13),transparent 28%)}
@@ -75,12 +77,12 @@
     .eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}
     h1,h2,h3{font-family:Manrope,sans-serif;margin:0}
     h1{font-size:clamp(46px,5.8vw,76px);line-height:1.01;letter-spacing:-3.2px;max-width:760px}
-    h1 em{font-style:normal;color:var(--gold)}
+    h1 em{font-style:normal;color:#76571f}
     .lead{font-size:18px;color:#5f6c77;max-width:670px;margin:24px 0 30px}
     .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
     .hero-proof{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;padding-top:24px;border-top:1px solid rgba(13,24,36,.12)}
     .proof-item strong{display:block;font:800 19px Manrope,sans-serif;color:var(--navy)}
-    .proof-item span{font-size:12px;color:#6f7c86}
+    .proof-item span{font-size:12px;color:#596671}
 
     .hero-visual{position:relative;background:linear-gradient(145deg,var(--navy),#1b3043);min-height:690px;overflow:hidden}
     .hero-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(201,155,70,.13)),repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0,rgba(255,255,255,.025) 1px,transparent 1px,transparent 34px)}
@@ -91,15 +93,15 @@
     .arch-c{width:38%;height:26%;right:36%;top:46%;background:rgba(255,255,255,.025)}
     .visual-content{position:absolute;left:42px;right:42px;bottom:42px;color:#fff;z-index:2}
     .visual-kicker{font-size:11px;letter-spacing:.16em;color:var(--gold-2);font-weight:800;text-transform:uppercase;margin-bottom:11px}
-    .visual-content h3{font-size:34px;line-height:1.08;max-width:430px}
+    .visual-content h2{font-size:34px;line-height:1.08;max-width:430px}
     .visual-content p{color:#c5d0d9;max-width:440px;margin:12px 0 0;font-size:14px}
     .floating-card{position:absolute;top:44px;left:42px;z-index:2;background:#fff;color:var(--navy);border-radius:18px;padding:18px 20px;width:240px;box-shadow:var(--shadow)}
     .floating-card small{display:block;text-transform:uppercase;letter-spacing:.12em;color:#8a6a2c;font-weight:800;font-size:10px;margin-bottom:5px}
     .floating-card strong{font:800 31px Manrope,sans-serif}
-    .floating-card span{font-size:12px;color:#74808a}
+    .floating-card span{font-size:12px;color:#596671}
 
     section{padding:92px 0}
-    .section-kicker{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#8b6828;margin-bottom:12px}
+    .section-kicker{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#76571f;margin-bottom:12px}
     .section-title{font-size:clamp(34px,4.4vw,53px);line-height:1.08;letter-spacing:-2px;max-width:860px}
     .section-sub{font-size:17px;color:var(--muted);max-width:760px;margin:17px 0 0}
 
@@ -107,14 +109,14 @@
     .why-sticky{position:sticky;top:128px}
     .features{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-left:1px solid var(--line)}
     .feature{background:#fff;padding:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:220px}
-    .icon-box{width:43px;height:43px;border-radius:12px;background:#f3ede1;color:#8b6828;display:grid;place-items:center;font-weight:800;margin-bottom:22px}
+    .icon-box{width:43px;height:43px;border-radius:12px;background:#f3ede1;color:#76571f;display:grid;place-items:center;font-weight:800;margin-bottom:22px}
     .feature h3{font-size:18px;margin-bottom:8px}
     .feature p{font-size:14px;color:var(--muted);margin:0}
 
     .check-strip{background:var(--navy);color:#fff;padding:34px 0}
     .check-strip .container{display:grid;grid-template-columns:1.4fr repeat(3,.7fr);gap:26px;align-items:center}
-    .check-strip h3{font-size:22px}
-    .check-strip h3 span{color:var(--gold-2)}
+    .check-strip h2{font-size:22px}
+    .check-strip h2 span{color:var(--gold-2)}
     .check-stat{padding-left:22px;border-left:1px solid rgba(255,255,255,.15)}
     .check-stat strong{display:block;color:var(--gold-2);font:800 18px Manrope,sans-serif}
     .check-stat small{color:#aebac4}
@@ -122,6 +124,7 @@
     .plans-section{background:#101b27;color:#fff;position:relative;overflow:hidden}
     .plans-section:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(201,155,70,.08);right:-220px;top:-220px}
     .plans-section .section-sub{color:#b8c2cb}
+    .plans-section .section-kicker,.trust .section-kicker{color:var(--gold-2)}
     .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:42px;position:relative}
     .plan{background:#162431;border:1px solid #2a3b4a;border-radius:22px;padding:28px;display:flex;flex-direction:column;min-height:520px}
     .plan.featured{background:#fff;color:var(--navy);border-color:#fff;box-shadow:0 28px 65px rgba(0,0,0,.23);transform:translateY(-8px)}
@@ -131,7 +134,8 @@
     .price{font:800 44px Manrope,sans-serif;letter-spacing:-2px;margin:18px 0 0}
     .price small{font:600 12px Inter,sans-serif;color:#8e9ba6;letter-spacing:0}
     .plan-desc{font-size:13px;color:#aeb9c3;margin:8px 0 22px;min-height:40px}
-    .featured .plan-desc{color:#6d7983}
+    .featured .plan-desc{color:#596671}
+    .featured .price small{color:#596671}
     .plan ul{list-style:none;margin:0 0 28px;padding:20px 0 0;border-top:1px solid rgba(255,255,255,.12);display:grid;gap:12px;font-size:13px;flex:1}
     .featured ul{border-color:#e6e8ea}
     .plan li{display:flex;gap:9px}
@@ -179,7 +183,7 @@
     .step{position:relative;padding:2px 0 28px 34px}
     .step:last-child{padding-bottom:0}
     .step:before{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--gold);left:-6px;top:7px;box-shadow:0 0 0 6px var(--paper)}
-    .step small{font-weight:800;color:#9a7531;letter-spacing:.1em;text-transform:uppercase}
+    .step small{font-weight:800;color:#76571f;letter-spacing:.1em;text-transform:uppercase}
     .step h3{font-size:19px;margin:4px 0 5px}
     .step p{font-size:14px;color:var(--muted);margin:0;max-width:510px}
     .check-card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:32px;box-shadow:var(--shadow)}
@@ -189,7 +193,7 @@
     .row{display:grid;grid-template-columns:1fr auto;gap:12px;padding:15px 0;border-bottom:1px solid #edf0f1;font-size:13px}
     .row:last-child{border-bottom:0}
     .row strong{font-weight:700}
-    .ok{color:#24825e;font-weight:700}.warn{color:#a9781f;font-weight:700}
+    .ok{color:#24825e;font-weight:700}.warn{color:#76571f;font-weight:700}
 
     .host{padding-top:10px}
     .host-shell{background:var(--cream);border-radius:30px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
@@ -198,7 +202,7 @@
     .host-number{position:absolute;left:36px;top:34px;color:rgba(255,255,255,.06);font:800 140px Manrope,sans-serif;line-height:1}
     .host-card{position:absolute;left:42px;right:42px;bottom:42px;z-index:2;color:#fff}
     .host-card .section-kicker{color:var(--gold-2)}
-    .host-card h3{font-size:39px;line-height:1.08;max-width:480px}
+    .host-card h2{font-size:39px;line-height:1.08;max-width:480px}
     .host-card p{color:#c5d0d9;max-width:480px}
     .host-copy{padding:52px;display:flex;flex-direction:column;justify-content:center}
     .host-copy .section-title{font-size:38px}
@@ -225,9 +229,9 @@
 
     footer{background:#0a131d;color:#8f9ca7;margin-top:92px}
     .footer-main{display:grid;grid-template-columns:1.4fr repeat(2,.7fr);gap:36px;padding:48px 0 34px}
-     .footer-logo img{height:66px;/*filter:brightness(1) invert(1)*/;opacity:.92} 
+     .footer-logo img{width:auto;height:66px;max-width:100%;object-fit:contain;/*filter:brightness(1) invert(1)*/;opacity:.92}
     .footer-logo p{font-size:12px;max-width:340px;color:#8f9ca7}
-    .footer-col h4{font:700 13px Manrope,sans-serif;color:#fff;margin:0 0 12px}
+    .footer-col h2{font:700 13px Manrope,sans-serif;color:#fff;letter-spacing:normal;margin:0 0 12px}
     .footer-col a,.footer-col span{display:block;font-size:12px;margin:7px 0;color:#9ca8b1}
     .footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding:18px 0 25px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:11px}
 
@@ -249,7 +253,7 @@
       .host-copy{padding:32px 26px}.host-visual{min-height:450px}.host-card{left:26px;right:26px;bottom:28px}.host-card h3{font-size:31px}.included-grid,.trust-points,.business-list{grid-template-columns:1fr}.business-shell{padding:30px 26px}
       .cta-shell{padding:34px 26px}.cta-actions .btn{width:100%}.hero-actions .btn{width:100%}.footer-main{padding-top:38px}
       .issue-grid{grid-template-columns:1fr 1fr;gap:9px}.issue{padding:15px 12px;min-height:80px;font-size:12px}.issue b{font-size:21px}
-      .wa-sticky{display:flex;position:fixed;right:16px;bottom:16px;z-index:40;width:54px;height:54px;border-radius:50%;align-items:center;justify-content:center;background:var(--green);color:#fff;font-size:24px;box-shadow:0 8px 22px rgba(0,0,0,.2)}
+      .wa-sticky{display:flex;position:fixed;right:16px;bottom:16px;z-index:40;width:54px;height:54px;border-radius:50%;align-items:center;justify-content:center;background:#176b3a;color:#fff;font-size:13px;font-weight:800;box-shadow:0 8px 22px rgba(0,0,0,.2)}
     }
   </style>
 </head>
@@ -261,14 +265,14 @@
   <header>
     <div class="container nav">
       <a class="logo-wrap" href="#top" aria-label="GEOS Care">
-        <img src="./assets/logo.png" alt="GEOS Care" />
+        <img src="./assets/logo.png" alt="GEOS Care" width="1536" height="768" />
         <span class="care-tag">GEOS Care</span>
       </a>
       <nav class="navlinks" aria-label="Navigazione principale">
         <a href="#vantaggi">Vantaggi</a><a href="#piani">Piani</a><a href="#come-funziona">Come funziona</a><a href="#host">Per Host</a><a href="#faq">FAQ</a>
       </nav>
       <a class="btn btn-dark" href="#contatti">Parla con GEOS</a>
-      <button class="menu-btn" id="menuBtn" aria-label="Apri menu">☰</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Apri menu" aria-controls="mobilePanel" aria-expanded="false">☰</button>
     </div>
   </header>
 
@@ -297,7 +301,7 @@
         <div class="hero-visual" aria-label="GEOS Care, servizio di manutenzione">
           <div class="architecture"><div class="arch-line arch-a"></div><div class="arch-line arch-b"></div><div class="arch-line arch-c"></div></div>
           <div class="floating-card"><small>La tua casa</small><strong>SEMPRE</strong><br><span>assistita da GEOS</span></div>
-          <div class="visual-content"><div class="visual-kicker">GEOS · Care</div><h3>La tua casa. Sempre assistita.</h3><p>Un servizio di manutenzione e assistenza tecnica in abbonamento, con veri tecnici sul territorio.</p></div>
+          <div class="visual-content"><div class="visual-kicker">GEOS · Care</div><h2>La tua casa. Sempre assistita.</h2><p>Un servizio di manutenzione e assistenza tecnica in abbonamento, con veri tecnici sul territorio.</p></div>
         </div>
       </div>
     </section>
@@ -321,13 +325,13 @@
     <section class="care-intro" id="check">
       <div class="container care-grid">
         <div><div class="section-kicker">Manutenzione preventiva</div><h2 class="section-title">Piccoli difetti, individuati prima.</h2><p class="section-sub">Durante il sopralluogo possiamo controllare anche altri elementi della casa, oltre al problema segnalato, per individuare piccoli difetti prima che peggiorino. Il controllo visivo è gratuito e non invasivo.</p><ul class="care-list" style="margin-top:24px"><li>Porte, finestre e ferramenta visibile</li><li>Silicone vicino a sanitari e lavelli</li><li>Accessori e fissaggi allentati</li><li>Crepe superficiali e piccoli fori</li><li>Battiscopa e coprifili scollati</li><li>Mensole e mobili accessibili</li><li>Elementi domestici da registrare</li></ul></div>
-        <div class="check-card"><div class="check-card-head"><img src="./assets/logo.png" alt="GEOS – Soluzioni Edili"><span class="status">REPORT GEOS CHECK</span></div><div class="row"><strong>Rubinetteria e perdite visibili</strong><span class="ok">✓ OK</span></div><div class="row"><strong>Silicone e sigillature</strong><span class="warn">⚠ Da controllare</span></div><div class="row"><strong>Porte e finestre</strong><span class="ok">✓ OK</span></div><div class="row"><strong>Scarichi</strong><span class="warn">🔧 Da sistemare</span></div><div class="row"><strong>Pareti e infiltrazioni</strong><span class="ok">✓ OK</span></div></div>
+        <div class="check-card"><div class="check-card-head"><img src="./assets/logo.png" alt="GEOS – Soluzioni Edili" width="1536" height="768"><span class="status">ESEMPIO DI REPORT</span></div><div class="row"><strong>Rubinetteria e perdite visibili</strong><span class="ok">✓ OK</span></div><div class="row"><strong>Silicone e sigillature</strong><span class="warn">⚠ Da controllare</span></div><div class="row"><strong>Porte e finestre</strong><span class="ok">✓ OK</span></div><div class="row"><strong>Scarichi</strong><span class="warn">🔧 Da sistemare</span></div><div class="row"><strong>Pareti e infiltrazioni</strong><span class="ok">✓ OK</span></div></div>
       </div>
     </section>
 
     <div class="check-strip">
       <div class="container">
-        <h3><span>Controllo visivo</span><br>Durante il sopralluogo del tuo problema.</h3>
+        <h2><span>Controllo visivo</span><br>Durante il sopralluogo del tuo problema.</h2>
         <div class="check-stat"><strong>Bagno</strong><small>silicone, accessori, fissaggi</small></div>
         <div class="check-stat"><strong>Infissi</strong><small>chiusure, maniglie, regolazioni</small></div>
         <div class="check-stat"><strong>Immobile</strong><small>crepe, umidità, ripristini</small></div>
@@ -338,13 +342,13 @@
       <div class="container">
         <div class="section-kicker">Piani GEOS Care</div>
         <h2 class="section-title">La tua casa, sempre assistita.</h2>
-        <p class="section-sub">Scegli il livello di assistenza tecnica più adatto al tuo immobile. Per Care Privati il piano comprende uscita ordinaria su appuntamento e sopralluoghi e preventivi gratuiti.</p>
+        <p class="section-sub">Scegli il livello di assistenza tecnica più adatto al tuo immobile. Care Privati prevede uscite ordinarie su appuntamento e sopralluoghi e preventivi gratuiti.</p>
         <div class="plans">
           <article class="plan">
             <div class="plan-top"><h3>Care Privati</h3></div>
             <div class="plan-desc">Il tuo artigiano di fiducia tutto l'anno. Un unico riferimento per piccole riparazioni e lavori di casa.</div>
             <ul><li>Diritto di chiamata illimitato</li><li>Uscite ordinarie su appuntamento</li><li>Contatto diretto via WhatsApp</li><li>Sopralluoghi e preventivi gratuiti</li><li>Priorità negli appuntamenti</li><li>Nessun costo di uscita ordinaria</li></ul>
-            <div class="price">5,99€ <small>/mese · piano annuale</small></div>
+            <div class="price">5,99 € <small>/mese · piano annuale</small></div>
             <div class="fine">12 rate mensili da 5,99 € per una sola unità abitativa residenziale. Lavori, materiali e ricambi sono esclusi dal canone e preventivati prima dell'esecuzione.</div>
             <a class="btn btn-outline-light" href="#contatti" data-plan="Care Privati">Scopri il piano adatto a te</a>
             <a class="btn btn-outline-light plan-pdf" href="./assets/GEOS_Care_Privati.pdf" target="_blank" rel="noopener">Apri il PDF del piano Care Privati</a>
@@ -353,18 +357,18 @@
             <div class="plan-top"><h3>Care Host</h3><!--<span class="tag"></span>--></div>
             <div class="plan-desc">Per B&B, affitti turistici e piccoli property manager.</div>
             <ul><li>Assistenza GEOS tutto l'anno</li><li>Un unico referente</li><li>Supporto WhatsApp</li><li>Priorità sugli interventi</li><li>GEOS Check prevenzione programmato</li><li>Interventi tra check-out e check-in</li><li>Tariffe riservate sui lavori extra</li></ul>
-            <div class="price">79€ <small>/mese IVA inclusa</small></div>
+            <div class="price">79 € <small>/mese IVA inclusa</small></div>
             <!-- <div class="fine">Il piano comprende fino a 6 ore annue di piccole manutenzioni. Materiali, ricambi e lavorazioni complesse sono esclusi e vengono preventivati separatamente.</div> -->
-            <a class="btn btn-gold" href="#host" data-plan="Care Plus">Scopri GEOS Care Host</a>
+            <a class="btn btn-gold" href="#host" data-plan="Care Host">Scopri GEOS Care Host</a>
             <a class="btn btn-light plan-pdf" href="./assets/GEOS_Care_Host.pdf" target="_blank" rel="noopener">Apri il PDF del piano Care Host</a>
           </article>
           <article class="plan">
             <div class="plan-top"><h3>Care Condomini</h3></div>
             <div class="plan-desc">Edifici e parti comuni</div>
             <ul><li>Unico referente operativo</li><li>Supporto WhatsApp</li><li>Priorità alta</li><li>GEOS Check prevenzione programmato</li><li>Interventi Care previsti</li><li>Tariffe dedicate sui lavori extra</li></ul>
-            <div class="price">119€ <small>/mese + IVA</small></div>
+            <div class="price">119 € <small>/mese + IVA</small></div>
             <div class="fine">Monte ore e condizioni vengono personalizzati in base agli immobili gestiti.</div>
-            <a class="btn btn-outline-light" href="#contatti" data-plan="Care Host">Scopri GEOS Care Condominio</a>
+            <a class="btn btn-outline-light" href="#contatti" data-plan="Care Condomini">Scopri GEOS Care Condomini</a>
           </article>
         </div>
         <div class="fine">Servizio di assistenza e manutenzione in abbonamento, soggetto a condizioni contrattuali, area di copertura, tipologia di immobile e disponibilità.</div>
@@ -395,7 +399,7 @@
           </div>
         </div>
         <div class="check-card">
-          <div class="check-card-head"><img src="./assets/logo.png" alt=" GEOS"><span class="status">CHECK ESEGUITO</span></div>
+          <div class="check-card-head"><img src="./assets/logo.png" alt="GEOS – Soluzioni Edili" width="1536" height="768"><span class="status">ESEMPIO DI CHECK</span></div>
           <div class="row"><strong>Silicone box doccia</strong><span class="warn">Da monitorare</span></div>
           <div class="row"><strong>Rubinetteria bagno</strong><span class="ok">OK</span></div>
           <div class="row"><strong>Scarico lavabo</strong><span class="ok">OK</span></div>
@@ -418,7 +422,7 @@
       <div class="container host-shell">
         <div class="host-visual">
           <div class="host-number">24</div>
-          <div class="host-card"><div class="section-kicker">GEOS Care Host</div><h3>Il tuo manutentore a Firenze, senza avere un dipendente.</h3><p>Per chi gestisce appartamenti, camere o strutture ricettive e ha bisogno di un referente operativo affidabile.</p></div>
+          <div class="host-card"><div class="section-kicker">GEOS Care Host</div><h2>Il tuo manutentore a Firenze, senza avere un dipendente.</h2><p>Per chi gestisce appartamenti, camere o strutture ricettive e ha bisogno di un referente operativo affidabile.</p></div>
         </div>
         <div class="host-copy">
           <div class="section-kicker">Per host e property manager</div>
@@ -446,11 +450,8 @@
         <div class="faq-list">
           <details><summary>GEOS Care è un'assicurazione?</summary><p>No. GEOS Care è un servizio di assistenza e manutenzione in abbonamento. Hai a disposizione una rete di tecnici e servizi secondo le condizioni del piano scelto.</p></details>
           <details><summary>Il canone include i lavori e i materiali?</summary><p>No. Il canone comprende il diritto di chiamata illimitato per le uscite ordinarie, sopralluoghi e preventivi. Riparazioni, materiali e ricambi vengono concordati separatamente e prima dell'esecuzione.</p></details>
-          <details><summary>I materiali sono inclusi?</summary><p>No, salvo diversa indicazione. Materiali e ricambi vengono conteggiati separatamente.</p></details>
-          <details><summary>Posso richiedere più interventi durante il piano?</summary><p>Sì. Per Care Privati il diritto di chiamata per le uscite ordinarie è illimitato. Ogni lavoro richiesto viene valutato e preventivato prima dell'esecuzione.</p></details>
-          <details><summary>Posso usare GEOS Care per una ristrutturazione?</summary><p>I lavori importanti e le ristrutturazioni non sono compresi nell'abbonamento, ma i clienti GEOS Care possono richiedere un preventivo dedicato.</p></details>
-          <details><summary>Quanti interventi posso richiedere?</summary><p>Con Care Privati hai diritto di chiamata illimitato per le uscite ordinarie su appuntamento. Ogni riparazione o sostituzione viene preventivata separatamente.</p></details>
-          <details><summary>Posso usare il piano per una ristrutturazione?</summary><p>No. Ristrutturazioni, opere strutturali e lavorazioni complesse vengono preventivate separatamente e non sono incluse nel canone.</p></details>
+          <details><summary>Quante uscite ordinarie posso richiedere?</summary><p>Per Care Privati il diritto di chiamata per le uscite ordinarie su appuntamento è illimitato. Riparazioni, materiali e ricambi vengono valutati e preventivati separatamente.</p></details>
+          <details><summary>Il piano comprende le ristrutturazioni?</summary><p>No. Ristrutturazioni, opere strutturali e lavorazioni complesse non sono incluse nel canone; puoi richiedere un preventivo dedicato.</p></details>
           <details><summary>In quali zone operate?</summary><p>Il servizio è pensato principalmente per Firenze e provincia. Per immobili fuori area verifichiamo disponibilità e condizioni dedicate.</p></details>
           <details><summary>Quanto dura il contratto?</summary><p>Il piano Care Privati ha durata annuale: 12 rate mensili da 5,99 € per una sola unità abitativa residenziale. Il rinnovo avviene soltanto con nuova conferma del cliente.</p></details>
         </div>
@@ -469,13 +470,13 @@
 
   <footer>
     <div class="container footer-main">
-      <div class="footer-logo"><img src="./assets/logo.png" alt="GEOS"><p>GEOS<br>GEOS Care<br>Firenze e provincia<br>Servizio di manutenzione e assistenza tecnica in abbonamento.</p></div>
-      <div class="footer-col"><h4>GEOS Care</h4><a href="#piani">Piani</a><a href="#come-funziona">Come funziona</a><a href="#host">Care Host</a><a href="#faq">Domande frequenti</a></div>
-      <div class="footer-col"><h4>Contatti</h4><span>Firenze e provincia</span><a href="mailto:geossoluzioni@gmail.com">Email: geossoluzioni@gmail.com</a><a href="https://wa.me/393898883634" target="_blank" rel="noopener">WhatsApp: contatta GEOS</a></div>
+      <div class="footer-logo"><img src="./assets/logo.png" alt="GEOS – Soluzioni Edili" width="1536" height="768"><p>GEOS<br>GEOS Care<br>Firenze e provincia<br>Servizio di manutenzione e assistenza tecnica in abbonamento.</p></div>
+      <div class="footer-col"><h2>GEOS Care</h2><a href="#piani">Piani</a><a href="#come-funziona">Come funziona</a><a href="#host">Care Host</a><a href="#faq">Domande frequenti</a></div>
+      <div class="footer-col"><h2>Contatti</h2><span>Firenze e provincia</span><a href="mailto:geossoluzioni@gmail.com">Email: geossoluzioni@gmail.com</a><a href="https://wa.me/393898883634" target="_blank" rel="noopener">WhatsApp: contatta GEOS</a></div>
     </div>
     <div class="container footer-bottom"><span>© <span id="year"></span> GEOS – Soluzioni Edili · Tutti i diritti riservati</span></div>
   </footer>
-  <a class="wa-sticky" href="https://wa.me/393898883634?text=Ciao%20GEOS%2C%20vorrei%20informazioni%20su%20GEOS%20Care" target="_blank" rel="noopener" aria-label="Scrivici su WhatsApp">⌕</a>
+  <a class="wa-sticky" href="https://wa.me/393898883634?text=Ciao%20GEOS%2C%20vorrei%20informazioni%20su%20GEOS%20Care" target="_blank" rel="noopener" aria-label="Contatta GEOS su WhatsApp">WA</a>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
@@ -485,9 +486,12 @@
       const open = mobilePanel.classList.toggle('show');
       document.body.classList.toggle('menu-open', open);
       menuBtn.textContent = open ? '✕' : '☰';
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? 'Chiudi menu' : 'Apri menu');
     });
     mobilePanel.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
       mobilePanel.classList.remove('show'); document.body.classList.remove('menu-open'); menuBtn.textContent='☰';
+      menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.setAttribute('aria-label', 'Apri menu');
     }));
     document.querySelectorAll('[data-plan]').forEach(link => link.addEventListener('click', () => {
       const plan = link.dataset.plan;

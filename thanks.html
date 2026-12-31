@@ -25,7 +25,7 @@
       text-align: center;
     }
     main { width: min(560px, 100%); }
-    img { width: 155px; margin: 0 auto 42px; }
+    img { width: 155px; height: auto; max-width: 100%; margin: 0 auto 42px; }
     .check {
       width: 64px;
       height: 64px;
@@ -58,16 +58,11 @@
 </head>
 <body>
   <main>
-    <img src="assets/logo.png" alt="Logo GEOS – Soluzioni Edili" />
+    <img src="assets/logo.png" alt="Logo GEOS – Soluzioni Edili" width="1536" height="768" />
     <div class="check" aria-hidden="true">&#10003;</div>
     <h1>Grazie per averci contattato.</h1>
-    <p>La tua richiesta e stata inviata correttamente. Ti ricontatteremo al piu presto.</p>
+    <p>La tua richiesta è stata inviata correttamente. Ti ricontatteremo al più presto.</p>
     <a href="index.html">Torna alla home</a>
   </main>
-  <script>
-    window.setTimeout(function () {
-      window.location.href = "index.html";
-    }, 5000);
-  </script>
 </body>
 </html>
